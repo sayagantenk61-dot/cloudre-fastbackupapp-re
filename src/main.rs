@@ -1,5 +1,5 @@
 //! cloudre — reverse-engineered client untuk app backup Android
-//! (com.fazconapps.backup.restore.data, Firebase project `fastbackupapp`).
+//! (com.fazconapps.backup.restore.data, Firebase project [REDACTED-PROJECT-ID]).
 //!
 //! Temuan RE (dump cloudstorage.zip dari publink pCloud):
 //!   - shared_prefs/POS.xml                               -> loginToken (ID token JWT)
@@ -180,7 +180,7 @@ pub fn appsync_query(query: &str, id_token: &str, label: &str) -> Result<(), Str
 
 fn usage() -> ! {
     eprintln!(
-        "cloudre — dump API app backup (fastbackupapp)\n\n\
+        "cloudre — dump API app backup ([REDACTED-PROJECT-ID])\n\n\
          PAKAI:\n  cloudre all '<ID_TOKEN>'   decode JWT + semua endpoint live (rekomendasi)\n\
          \x20 cloudre jwt '<ID_TOKEN>'   decode header+payload token saja\n\
          \x20 cloudre refresh            tukar refresh token (butuh key identitytoolkit)\n\

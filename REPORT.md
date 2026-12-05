@@ -8,7 +8,7 @@ Tool Rust: `/home/container/work/tmp/cloudre` (ureq+rustls, Rust 1.99.1, release
 - Firebase project: `[REDACTED-PROJECT-ID]` (project_number [REDACTED-PROJECT-NO])
 - App id: `1:[REDACTED-PROJECT-NO]:android:[REDACTED-APPID]`
 - Perangkat: Xiaomi Redmi [REDACTED-MODEL], Android 13 (SDK 33), MIUI TKQ1.220807.001
-- Akun aktif (POS.xml): [REDACTED-EMAIL] / uid [REDACTED-UID] / "fahmi lima", sign-in password
+- Akun aktif (POS.xml): [REDACTED-EMAIL] / uid [REDACTED-UID] / "f**** l***", sign-in password
 - Akun kedua (UserBook .pt + auth store XML): [REDACTED-EMAIL-2] / uid [REDACTED-UID-2]
 
 ## Auth

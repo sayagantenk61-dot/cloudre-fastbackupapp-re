@@ -21,8 +21,8 @@ use std::time::{SystemTime, UNIX_EPOCH};
 pub const DEFAULT_UA: &str = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.0.0 Mobile Safari/537.36";
 
 pub const FIREBASE_API_KEY: &str = "[REDACTED]"; // fireperf-only
-pub const FIREBASE_PROJECT_ID: &str = "fastbackupapp";
-pub const USER_ID: &str = "[REDACTED]"; // fahmi5@snd.de5.net
+pub const FIREBASE_PROJECT_ID: &str = "[REDACTED]";
+pub const USER_ID: &str = "[REDACTED]"; // email akun aktif (lihat REPORT lokal operator)
 
 pub const BASE_SECURETOKEN: &str = "https://securetoken.googleapis.com/v1/token";
 pub const BASE_IDENTITYTOOLKIT: &str = "https://identitytoolkit.googleapis.com/v1/accounts";
@@ -32,7 +32,7 @@ pub const BASE_APPSYNC: &str =
 
 pub const EP_BUCKET_COUNT: &str = "/api/v2/cloud-backup/bucketCount";
 
-/// Refresh token akun fahmi5@snd.de5.net (dari firebase auth store XML).
+/// Refresh token akun aktif (dari firebase auth store XML; nilai asli di lokal operator).
 pub const REFRESH_TOKEN_FAHMI5: &str = "[REDACTED]";
 
 pub const OUT_DIR: &str = "dump";

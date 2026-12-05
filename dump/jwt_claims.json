@@ -1,0 +1,20 @@
+{
+  "aud": "REDACTED",
+  "auth_time": 1796465987,
+  "email": "REDACTED",
+  "email_verified": true,
+  "exp": 1796469611,
+  "firebase": {
+    "identities": {
+      "email": [
+        "REDACTED"
+      ]
+    },
+    "sign_in_provider": "password"
+  },
+  "iat": 1796466011,
+  "iss": "https://securetoken.google.com/REDACTED",
+  "name": "REDACTED",
+  "sub": "REDACTED",
+  "user_id": "REDACTED"
+}
